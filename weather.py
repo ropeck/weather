@@ -95,8 +95,8 @@ class Weather:
     # hourly historic
     # https://docs.google.com/document/d/1wzejRIUONpdGv0P3WypGEqvSmtD5RAsNOOucvdNRi6k/edit
     # https://api.weather.com/v2/pws/observations/all/1day?stationId=KMAHANOV10&format=json&units=e&apiKey=yourApiKey
-    # https://api.weather.com/v2/pws/observations/hourly/7day?stationId=KCAAPTOS92&format=json&units=e&apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb&numericPrecision=decimal
-    # https://api.weather.com/v2/pws/dailysummary/7day?stationId=KCAAPTOS92&format=json&units=e&apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb&numericPrecision=decimal
+    # https://api.weather.com/v2/pws/observations/hourly/7day?stationId=KCAAPTOS92&format=json&units=e&apiKey=<WUNDERGROUND_API_KEY>&numericPrecision=decimal
+    # https://api.weather.com/v2/pws/dailysummary/7day?stationId=KCAAPTOS92&format=json&units=e&apiKey=<WUNDERGROUND_API_KEY>&numericPrecision=decimal
 
     def forecast_api_call(self, lat, lon, api_key):
         forecast_api = f"https://api.openweathermap.org/data/2.5/forecast?lat={lat}&lon={lon}&appid={api_key}&units=imperial"

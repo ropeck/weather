@@ -81,7 +81,7 @@
 <li>weather station api details</li>
 </ul>
 <p><a href="https://docs.google.com/document/d/1eKCnKXI9xnoMGRRzOL1xPCBihNV2rOet08qpE_gArAY/edit" rel="nofollow">https://docs.google.com/document/d/1eKCnKXI9xnoMGRRzOL1xPCBihNV2rOet08qpE_gArAY/edit</a></p>
-<p><a href="https://api.weather.com/v2/pws/observations/current?stationId=KCAAPTOS92&amp;format=json&amp;units=e&amp;apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb" rel="nofollow">https://api.weather.com/v2/pws/observations/current?stationId=KCAAPTOS92&amp;format=json&amp;units=e&amp;apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb</a></p>
+<p><a href="https://api.weather.com/v2/pws/observations/current?stationId=KCAAPTOS92&amp;format=json&amp;units=e&amp;apiKey=<WUNDERGROUND_API_KEY>" rel="nofollow">https://api.weather.com/v2/pws/observations/current?stationId=KCAAPTOS92&amp;format=json&amp;units=e&amp;apiKey=<WUNDERGROUND_API_KEY></a></p>
 <p>result</p>
 <pre><code>  "observations": [
     {
@@ -117,15 +117,15 @@
 }
 </code></pre>
 <p>use the lat/long of the station to look up the forcast
-<a href="https://api.weather.com/v3/wx/forecast/daily/5day?geocode=36.973396,-121.908257&amp;format=json&amp;units=e&amp;language=en-US&amp;apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb" rel="nofollow">https://api.weather.com/v3/wx/forecast/daily/5day?geocode=36.973396,-121.908257&amp;format=json&amp;units=e&amp;language=en-US&amp;apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb</a></p>
+<a href="https://api.weather.com/v3/wx/forecast/daily/5day?geocode=36.973396,-121.908257&amp;format=json&amp;units=e&amp;language=en-US&amp;apiKey=<WUNDERGROUND_API_KEY>" rel="nofollow">https://api.weather.com/v3/wx/forecast/daily/5day?geocode=36.973396,-121.908257&amp;format=json&amp;units=e&amp;language=en-US&amp;apiKey=<WUNDERGROUND_API_KEY></a></p>
 <p><a href="https://www.pwsweather.com/" rel="nofollow">https://www.pwsweather.com/</a></p>
 <p>Cumulus and Meteotemplate</p>
 <h1>
 <a id="user-content-openweathermap" class="anchor" href="#openweathermap" aria-hidden="true"><span aria-hidden="true" class="octicon octicon-link"></span></a>openweathermap</h1>
-<p>b69ed8db8927bd983bf8388c067c5626
+<p><OPENWEATHERMAP_API_KEY>
 api.openweathermap.org/data/2.5/forecast?lat={lat}&amp;lon={lon}&amp;appid={API key}</p>
 <p>http://
-api.openweathermap.org/data/2.5/forecast?lat=36.973396&amp;lon=-121.908257&amp;appid=b69ed8db8927bd983bf8388c067c5626</p>
+api.openweathermap.org/data/2.5/forecast?lat=36.973396&amp;lon=-121.908257&amp;appid=<OPENWEATHERMAP_API_KEY></p>
 <pre><code>{
   "cod": "200",
   "message": 0,
@@ -179,10 +179,10 @@ api.openweathermap.org/data/2.5/forecast?lat=36.973396&amp;lon=-121.908257&amp;a
 <p>current data and historical data are available with the api
 collect this data and save it to a local sqlite database for reports and graphs</p>
 <p>5 minute stats</p>
-<pre><code>wget -O - 'https://api.weather.com/v2/pws/observations/hourly/1day?stationId=KCAAPTOS92&amp;format=json&amp;units=e&amp;apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb' | jq
+<pre><code>wget -O - 'https://api.weather.com/v2/pws/observations/hourly/1day?stationId=KCAAPTOS92&amp;format=json&amp;units=e&amp;apiKey=<WUNDERGROUND_API_KEY>' | jq
 </code></pre>
 <p>hourly stats</p>
-<pre><code>wget -O - 'https://api.weather.com/v2/pws/observations/hourly/7day?stationId=KCAAPTOS92&amp;format=json&amp;units=e&amp;apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb' | jq
+<pre><code>wget -O - 'https://api.weather.com/v2/pws/observations/hourly/7day?stationId=KCAAPTOS92&amp;format=json&amp;units=e&amp;apiKey=<WUNDERGROUND_API_KEY>' | jq
 
 {
   "observations": [
