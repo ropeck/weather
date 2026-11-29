@@ -12,7 +12,7 @@
 https://docs.google.com/document/d/1eKCnKXI9xnoMGRRzOL1xPCBihNV2rOet08qpE_gArAY/edit
 
 
-https://api.weather.com/v2/pws/observations/current?stationId=KCAAPTOS92&format=json&units=e&apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb
+https://api.weather.com/v2/pws/observations/current?stationId=KCAAPTOS92&format=json&units=e&apiKey=<WUNDERGROUND_API_KEY>
 
 result
 ```
@@ -51,7 +51,7 @@ result
 ```
 
 use the lat/long of the station to look up the forcast
-https://api.weather.com/v3/wx/forecast/daily/5day?geocode=36.973396,-121.908257&format=json&units=e&language=en-US&apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb
+https://api.weather.com/v3/wx/forecast/daily/5day?geocode=36.973396,-121.908257&format=json&units=e&language=en-US&apiKey=<WUNDERGROUND_API_KEY>
 
 https://www.pwsweather.com/
 
@@ -59,11 +59,11 @@ Cumulus and Meteotemplate
 
 
 # openweathermap
-b69ed8db8927bd983bf8388c067c5626
+<OPENWEATHERMAP_API_KEY>
 api.openweathermap.org/data/2.5/forecast?lat={lat}&lon={lon}&appid={API key}
 
 http://
-api.openweathermap.org/data/2.5/forecast?lat=36.973396&lon=-121.908257&appid=b69ed8db8927bd983bf8388c067c5626
+api.openweathermap.org/data/2.5/forecast?lat=36.973396&lon=-121.908257&appid=<OPENWEATHERMAP_API_KEY>
 
 
 ```
@@ -122,12 +122,12 @@ collect this data and save it to a local sqlite database for reports and graphs
 
 5 minute stats
 ```
-wget -O - 'https://api.weather.com/v2/pws/observations/hourly/1day?stationId=KCAAPTOS92&format=json&units=e&apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb' | jq
+wget -O - 'https://api.weather.com/v2/pws/observations/hourly/1day?stationId=KCAAPTOS92&format=json&units=e&apiKey=<WUNDERGROUND_API_KEY>' | jq
 ```
 
 hourly stats
 ```
-wget -O - 'https://api.weather.com/v2/pws/observations/hourly/7day?stationId=KCAAPTOS92&format=json&units=e&apiKey=5bb5ecb88c674ef9b5ecb88c67def9fb' | jq
+wget -O - 'https://api.weather.com/v2/pws/observations/hourly/7day?stationId=KCAAPTOS92&format=json&units=e&apiKey=<WUNDERGROUND_API_KEY>' | jq
 
 {
   "observations": [
